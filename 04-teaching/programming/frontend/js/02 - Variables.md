@@ -114,11 +114,11 @@ let b = 5;
 
 ## Amaliyot
 
-- [ ] `let` bilan o'zingizning ismingizni saqlang va konsolga chiqaring
-- [ ] `const` bilan `PI` yarating, keyin uni qayta tayinlashga urinib ko'ring
-- [ ] Ikki o'zgaruvchi yarating va ularning qiymatini almashtiring
-- [ ] `if` blokida `let` o'zgaruvchi yarating va tashqarida chaqirib, xatoni ko'ring
-- [ ] Quyidagi nomlardan qaysi biri to'g'ri: `my-name`, `myName`, `2name`, `_name`?
+- [x] `let` bilan o'zingizning ismingizni saqlang va konsolga chiqaring
+- [x] `const` bilan `PI` yarating, keyin uni qayta tayinlashga urinib ko'ring
+- [x] Ikki o'zgaruvchi yarating va ularning qiymatini almashtiring
+- [x] `if` blokida `let` o'zgaruvchi yarating va tashqarida chaqirib, xatoni ko'ring
+- [x] Quyidagi nomlardan qaysi biri to'g'ri: `my-name`, `myName`, `2name`, `_name`?
 
 ## Xulosa
 
@@ -129,8 +129,8 @@ let b = 5;
 
 ## Savollar
 
-- [ ] `let` va `const` ni qachon farqlash kerak?
-- [ ] Block scope nima uchun muhim?
+- [x] `let` va `const` ni qachon farqlash kerak?
+- [x] Block scope nima uchun muhim?
 
 ## Bog'liq
 

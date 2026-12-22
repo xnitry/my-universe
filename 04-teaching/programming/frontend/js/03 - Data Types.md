@@ -23,7 +23,7 @@ JavaScript da ma'lumot turlari ikki guruhga bo'linadi:
 | **Primitive** | To'g'ridan-to'g'ri qiymat | number, string, boolean, undefined, null, bigint, symbol |
 | **Reference** | Xotiradagi manzil orqali | object (massiv, funksiya ham shu yerga kiradi) |
 
-Reference turlar keyingi darslarda: [[07-Arrays]], [[08-Objects]].
+Reference turlar keyingi darslarda: [[07 - Arrays]], [[08 - Objects]].
 
 ### Primitive turlar
 
